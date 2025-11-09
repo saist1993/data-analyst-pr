@@ -1,0 +1,37 @@
+{
+  "question": "What is the distribution of order amounts?",
+  "summary": "Order amount distribution shows most orders fall between $20-$150, with a peak around $75. The distribution is slightly right-skewed with a few high-value orders above $200.",
+  "sql_queries": [
+    "SELECT order_amount FROM orders"
+  ],
+  "chart_type": "histogram",
+  "x_column": "order_amount",
+  "y_column": null,
+  "data": [
+    {"order_amount": 29.99},
+    {"order_amount": 45.50},
+    {"order_amount": 78.25},
+    {"order_amount": 124.00},
+    {"order_amount": 89.75},
+    {"order_amount": 156.30},
+    {"order_amount": 62.40},
+    {"order_amount": 95.80},
+    {"order_amount": 134.50},
+    {"order_amount": 72.15},
+    {"order_amount": 188.90},
+    {"order_amount": 55.60},
+    {"order_amount": 103.25},
+    {"order_amount": 67.85},
+    {"order_amount": 142.70},
+    {"order_amount": 81.30},
+    {"order_amount": 115.45},
+    {"order_amount": 49.90},
+    {"order_amount": 168.20},
+    {"order_amount": 93.55},
+    {"order_amount": 127.60},
+    {"order_amount": 74.25},
+    {"order_amount": 199.99},
+    {"order_amount": 58.40},
+    {"order_amount": 110.75}
+  ]
+}

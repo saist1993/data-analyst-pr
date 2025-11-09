@@ -1,0 +1,24 @@
+# User permissions - which databases each user can access
+
+user_permissions:
+  alice:
+    databases:
+      - sales_demo
+      - chinook
+      - sakila
+      - northwind
+
+  bob:
+    databases:
+      - sales_demo
+      - chinook
+
+  admin:
+    databases:
+      - sales_demo
+      - chinook
+      - sakila
+      - northwind
+
+  restricted_user:
+    databases: []

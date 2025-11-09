@@ -1,0 +1,17 @@
+# Main Configuration File
+#
+# Configuration is now split across multiple files for better organization:
+#
+# - config/databases.yaml    - Database connections and metadata
+# - config/users.yaml        - User permissions
+# - config/llm.yaml          - LLM and model settings
+# - config/visualization.yaml - Visualization styling
+#
+# All configs are automatically loaded and merged by src/core/config_loader.py
+# Use: from src.core.config_loader import load_config
+#
+# This file is kept for backwards compatibility and documentation.
+# You can still add configuration here if needed, or use the split files.
+
+# NOTE: The split config files in config/ directory take precedence.
+# If you want to override settings, edit the specific file in config/

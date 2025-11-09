@@ -1,0 +1,10 @@
+# Ignore generated reports
+reports/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore temporary evaluation findings
+FLEXIBLE_EVALUATION_SUMMARY.md
+INITIAL_EVALUATION_FINDINGS.md

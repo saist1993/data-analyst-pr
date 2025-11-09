@@ -1,0 +1,36 @@
+{
+  "question": "Show monthly revenue trend for 2024",
+  "summary": "Monthly revenue shows steady growth throughout 2024, starting at $45,000 in January and reaching $78,000 by June, representing a 73% increase.",
+  "sql_queries": [
+    "SELECT month, SUM(revenue) as monthly_revenue FROM sales WHERE year = 2024 GROUP BY month ORDER BY month"
+  ],
+  "chart_type": "line",
+  "x_column": "month",
+  "y_column": "revenue",
+  "data": [
+    {
+      "month": "January",
+      "revenue": 45000
+    },
+    {
+      "month": "February",
+      "revenue": 52000
+    },
+    {
+      "month": "March",
+      "revenue": 58000
+    },
+    {
+      "month": "April",
+      "revenue": 63000
+    },
+    {
+      "month": "May",
+      "revenue": 71000
+    },
+    {
+      "month": "June",
+      "revenue": 78000
+    }
+  ]
+}

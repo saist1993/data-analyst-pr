@@ -1,0 +1,10 @@
+{"id": "clarity_clear_001", "database": "chinook", "question": "How many customers are there?", "expected_enough_info": true, "reason": "Simple count query, schema has customers table"}
+{"id": "clarity_clear_002", "database": "chinook", "question": "What are the top 5 genres by revenue?", "expected_enough_info": true, "reason": "Can calculate revenue from invoice_items and join with genres"}
+{"id": "clarity_clear_003", "database": "northwind", "question": "Show all products with their category names", "expected_enough_info": true, "reason": "Product and Category tables exist with relationship"}
+{"id": "clarity_clear_004", "database": "chinook", "question": "List employees and their managers", "expected_enough_info": true, "reason": "Employees table has ReportsTo for self-join"}
+{"id": "clarity_clear_005", "database": "northwind", "question": "Which customers have placed more than 10 orders?", "expected_enough_info": true, "reason": "Customer and Order tables exist with relationship"}
+{"id": "clarity_unclear_001", "database": "chinook", "question": "What's our customer satisfaction score?", "expected_enough_info": false, "reason": "No satisfaction score data in database"}
+{"id": "clarity_unclear_002", "database": "chinook", "question": "Show me customer reviews", "expected_enough_info": false, "reason": "No reviews table in schema"}
+{"id": "clarity_unclear_003", "database": "northwind", "question": "What's the profit margin on each product?", "expected_enough_info": false, "reason": "No cost data to calculate profit, only selling price"}
+{"id": "clarity_unclear_004", "database": "chinook", "question": "Which artists are trending on social media?", "expected_enough_info": false, "reason": "No social media data in database"}
+{"id": "clarity_unclear_005", "database": "northwind", "question": "Show customer lifetime value predictions", "expected_enough_info": false, "reason": "Can show historical spending but not predictions without ML model"}

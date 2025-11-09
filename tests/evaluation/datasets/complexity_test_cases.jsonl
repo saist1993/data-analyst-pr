@@ -1,0 +1,14 @@
+{"id": "complexity_simple_001", "database": "chinook", "question": "How many customers are there?", "expected_is_complex": false, "reason": "Single table, simple count"}
+{"id": "complexity_simple_002", "database": "chinook", "question": "List all genres", "expected_is_complex": false, "reason": "Single table SELECT"}
+{"id": "complexity_simple_003", "database": "northwind", "question": "Show all products with price greater than 20", "expected_is_complex": false, "reason": "Single table with WHERE clause"}
+{"id": "complexity_simple_004", "database": "chinook", "question": "What are the top 5 albums by number of tracks?", "expected_is_complex": false, "reason": "Simple aggregation with GROUP BY"}
+{"id": "complexity_simple_005", "database": "northwind", "question": "Show products with their category names", "expected_is_complex": false, "reason": "Simple 2-table JOIN"}
+{"id": "complexity_simple_006", "database": "chinook", "question": "What's the total revenue from all invoices?", "expected_is_complex": false, "reason": "Single aggregation SUM"}
+{"id": "complexity_simple_007", "database": "chinook", "question": "List employees with their manager names", "expected_is_complex": false, "reason": "Self-join but straightforward"}
+{"id": "complexity_complex_001", "database": "chinook", "question": "Compare Rock vs Jazz revenue trends over the past 3 years", "expected_is_complex": true, "reason": "Requires temporal grouping, comparison across years"}
+{"id": "complexity_complex_002", "database": "northwind", "question": "Which products show declining sales month-over-month?", "expected_is_complex": true, "reason": "Requires trend analysis, multiple time periods"}
+{"id": "complexity_complex_003", "database": "chinook", "question": "Identify customers whose spending increased by more than 50% this year", "expected_is_complex": true, "reason": "Year-over-year comparison with percentage calculation"}
+{"id": "complexity_complex_004", "database": "northwind", "question": "Show the top 3 products in each category by revenue", "expected_is_complex": true, "reason": "Requires window functions or subqueries per group"}
+{"id": "complexity_complex_005", "database": "chinook", "question": "Find genres that are growing in popularity while others decline", "expected_is_complex": true, "reason": "Comparative trend analysis across multiple dimensions"}
+{"id": "complexity_complex_006", "database": "northwind", "question": "Calculate customer lifetime value and segment into quartiles", "expected_is_complex": true, "reason": "Requires aggregation + statistical distribution"}
+{"id": "complexity_complex_007", "database": "chinook", "question": "Show correlation between employee sales performance and customer retention", "expected_is_complex": true, "reason": "Multi-step analysis with correlation calculation"}

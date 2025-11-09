@@ -1,0 +1,23 @@
+# LLM and model configuration
+
+# Main LLM configuration
+llm:
+  provider: "openrouter"
+  model: "openrouter/openai/gpt-4.1"
+  # Set your API key in environment variable: OPENROUTER_API_KEY
+  # or uncomment and add here (not recommended for production):
+  # api_key: "your-api-key-here"
+  temperature: 0.0  # Use 0 for deterministic results in analysis
+  max_tokens: 2000
+
+# SQL execution configuration
+sql_execution:
+  max_retries: 3  # Number of automatic correction attempts for failed queries
+  correction_model: "gpt-4.1"  # Lightweight model for SQL corrections
+  correction_temperature: 0.1  # Slight creativity for edge case fixes
+
+# Validation and retry configuration
+validation:
+  max_retries: 3  # Number of analysis retries if validation fails
+  judge_model: "gpt-4.1"  # Model for LLM-as-judge validation (supports structured outputs)
+  judge_temperature: 0.0  # Deterministic validation

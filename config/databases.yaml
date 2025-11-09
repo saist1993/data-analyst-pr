@@ -1,0 +1,97 @@
+# Database connections and metadata
+
+databases:
+  sales_demo:
+    dsn: "sqlite:///databases/sales_demo.db"
+    metadata:
+      description: "Demo sales database with customers, products, orders, and order items"
+      company_info:
+        name: "Demo Retail Company"
+        industry: "E-commerce & Retail"
+        data_period: "2023-2024"
+        currency: "USD"
+        region: "North America"
+        business_context: "Online retail business selling electronics and accessories. Database tracks customer orders, product inventory, and sales performance."
+      tables:
+        customers: "Customer information including name, email, city, country"
+        products: "Product catalog with prices and stock"
+        orders: "Customer orders with dates and totals"
+        order_items: "Individual items within orders"
+
+  chinook:
+    dsn: "sqlite:///databases/chinook.db"
+    metadata:
+      description: "Digital media store database with music tracks, albums, artists, customers, and invoices (59 customers, 412 invoices, 3503 tracks)"
+      company_info:
+        name: "Chinook Digital Music Store"
+        industry: "Digital Media & Entertainment"
+        data_period: "Sample dataset"
+        currency: "USD"
+        region: "Global"
+        business_context: "Digital music store selling tracks and albums. Tracks customer purchases, playlists, and artist catalogs. Standard sample database for ORM demos and testing."
+      tables:
+        albums: "Music albums with titles and artist references"
+        artists: "Recording artists and bands"
+        customers: "Customer information including contact details and support representatives"
+        employees: "Store employees with hierarchical reporting structure"
+        genres: "Music genres categorization"
+        invoices: "Customer purchase invoices with billing details"
+        invoice_items: "Line items for each invoice with tracks purchased"
+        media_types: "Audio file formats (MPEG, AAC, etc.)"
+        playlists: "User-created playlists"
+        playlist_track: "Tracks included in each playlist"
+        tracks: "Individual music tracks with duration, pricing, and album/genre"
+
+  sakila:
+    dsn: "sqlite:///databases/sakila.db"
+    metadata:
+      description: "DVD rental store database with films, actors, customers, and rentals (599 customers, 1000 films, 16044 rentals)"
+      company_info:
+        name: "Sakila DVD Rentals"
+        industry: "Entertainment & Video Rental"
+        data_period: "Sample dataset"
+        currency: "USD"
+        region: "Multi-store chain"
+        business_context: "DVD rental business managing film inventory, customer rentals, payments, and staff. Standard schema for tutorials and documentation examples."
+      tables:
+        actor: "Film actors with first and last names"
+        address: "Physical addresses for customers and staff"
+        category: "Film categories (Action, Comedy, Drama, etc.)"
+        city: "Cities associated with addresses"
+        country: "Countries for geographic data"
+        customer: "Customer information and rental history"
+        film: "Films available for rent with ratings, length, and descriptions"
+        film_actor: "Many-to-many relationship between films and actors"
+        film_category: "Film categorization"
+        inventory: "Physical inventory items in each store"
+        language: "Film language information"
+        payment: "Customer payments for rentals"
+        rental: "Rental transactions with dates and return information"
+        staff: "Store staff and managers"
+        store: "Store locations"
+
+  northwind:
+    dsn: "sqlite:///databases/northwind_small.sqlite"
+    metadata:
+      description: "Small business ERP database with customers, orders, products, and suppliers (91 customers, 830 orders, 77 products)"
+      company_info:
+        name: "Northwind Traders"
+        industry: "Import/Export & Wholesale"
+        data_period: "Sample dataset"
+        currency: "USD"
+        region: "International"
+        business_context: "Import-export business managing customer orders, product inventory, suppliers, and shipping. Classic Microsoft Access sample database demonstrating ERP concepts."
+      tables:
+        Category: "Product categories"
+        Customer: "Customer companies with contact information"
+        CustomerCustomerDemo: "Customer demographic relationships"
+        CustomerDemographic: "Customer demographic classifications"
+        Employee: "Company employees with roles and territories"
+        EmployeeTerritory: "Employee territory assignments"
+        Order: "Customer orders with dates and shipping details"
+        OrderDetail: "Order line items with products and quantities"
+        Product: "Products with pricing, stock levels, and supplier info"
+        Region: "Geographic regions"
+        Shipper: "Shipping companies"
+        Supplier: "Product suppliers with contact information"
+        Territory: "Sales territories"

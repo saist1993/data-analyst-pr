@@ -1,0 +1,40 @@
+# Company visualization style configuration
+
+visualization:
+  style:
+    # Figure settings
+    figure_width: 10
+    figure_height: 6
+    dpi: 150
+    facecolor: "white"
+
+    # Plot area styling
+    plot_facecolor: "#f8f9fa"
+    grid_enabled: true
+    grid_alpha: 0.3
+
+    # Font sizes
+    title_size: 13
+    title_weight: "bold"
+    label_size: 11
+    tick_size: 10
+    legend_size: 10
+
+    # Line and bar styling
+    line_width: 2
+    bar_edge_width: 0.5
+    bar_alpha: 0.8
+
+    # Company color palette (used in order for different data series)
+    colors:
+      - "#2E86AB"  # Primary blue
+      - "#A23B72"  # Magenta
+      - "#F18F01"  # Orange
+      - "#C73E1D"  # Red
+      - "#6A994E"  # Green
+      - "#9D4EDD"  # Purple
+
+    # Branding (optional - leave empty to disable)
+    company_name: ""  # e.g., "Acme Corp"
+    logo_path: ""     # e.g., "assets/logo.png"
+    add_watermark: false
